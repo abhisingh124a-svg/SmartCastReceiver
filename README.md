@@ -1,0 +1,2 @@
+# SmartCastReceiver
+cast receiver
